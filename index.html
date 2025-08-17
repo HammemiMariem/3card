@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Theme Toggle Button -->
+        <div class="theme-toggle-container">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i data-feather="sun" class="sun-icon"></i>
+                <i data-feather="moon" class="moon-icon"></i>
+            </button>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">Product Gallery</h1>
+            <p class="subtitle">Discover our premium collection</p>
+        </header>
+
+        <!-- Product Gallery -->
+        <main class="gallery">
+            <article class="product-card" data-delay="0">
+                <div class="card-image">
+                    <svg width="100%" height="200" viewBox="0 0 400 200" class="product-image">
+                        <rect width="100%" height="100%" fill="var(--accent-color)" opacity="0.1"/>
+                        <circle cx="200" cy="100" r="40" fill="var(--accent-color)" opacity="0.6"/>
+                        <text x="200" y="110" text-anchor="middle" fill="var(--accent-color)" font-size="16" font-weight="bold">Product</text>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <h3 class="product-title">Premium Headphones</h3>
+                    <p class="product-description">High-quality wireless headphones with noise cancellation</p>
+                    <div class="product-price">$299.99</div>
+                    <div class="card-overlay">
+                        <div class="overlay-content">
+                            <p class="overlay-text">Premium audio experience with 30-hour battery life</p>
+                            <button class="cta-button">
+                                <i data-feather="shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-delay="200">
+                <div class="card-image">
+                    <svg width="100%" height="200" viewBox="0 0 400 200" class="product-image">
+                        <rect width="100%" height="100%" fill="var(--secondary-color)" opacity="0.1"/>
+                        <rect x="150" y="75" width="100" height="50" rx="8" fill="var(--secondary-color)" opacity="0.6"/>
+                        <text x="200" y="105" text-anchor="middle" fill="var(--secondary-color)" font-size="14" font-weight="bold">Smart</text>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <h3 class="product-title">Smart Watch Pro</h3>
+                    <p class="product-description">Advanced fitness tracking with heart rate monitoring</p>
+                    <div class="product-price">$399.99</div>
+                    <div class="card-overlay">
+                        <div class="overlay-content">
+                            <p class="overlay-text">Track your fitness goals with precision and style</p>
+                            <button class="cta-button">
+                                <i data-feather="shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-delay="400">
+                <div class="card-image">
+                    <svg width="100%" height="200" viewBox="0 0 400 200" class="product-image">
+                        <rect width="100%" height="100%" fill="var(--tertiary-color)" opacity="0.1"/>
+                        <path d="M160 80 L240 80 L240 120 L160 120 Z M170 90 L230 90 M170 100 L220 100 M170 110 L215 110" 
+                              stroke="var(--tertiary-color)" stroke-width="3" fill="none" opacity="0.6"/>
+                        <text x="200" y="140" text-anchor="middle" fill="var(--tertiary-color)" font-size="14" font-weight="bold">Laptop</text>
+                    </svg>
+                </div>
+                <div class="card-content">
+                    <h3 class="product-title">Ultrabook Elite</h3>
+                    <p class="product-description">Lightweight laptop with powerful performance</p>
+                    <div class="product-price">$1,299.99</div>
+                    <div class="card-overlay">
+                        <div class="overlay-content">
+                            <p class="overlay-text">Perfect for professionals and creative work</p>
+                            <button class="cta-button">
+                                <i data-feather="shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

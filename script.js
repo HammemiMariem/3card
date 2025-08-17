@@ -152,12 +152,14 @@ class AnimationManager {
      * Setup intersection observer for fade-in animations
      */
     setupIntersectionObserver() {
+        // Ensure cards are visible immediately
+        this.cards.forEach(card => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+        });
+        
         // Check if user prefers reduced motion
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            this.cards.forEach(card => {
-                card.style.opacity = '1';
-                card.style.transform = 'translateY(0)';
-            });
             return;
         }
 
